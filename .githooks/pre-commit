@@ -1,0 +1,50 @@
+#!/bin/sh
+# Regenera os indices centralizados antes de cada commit e inclui a
+# atualizacao automaticamente, caso algo tenha mudado em knowledge/dominio/
+# ou tarefas/.
+#
+# Instalado via: git config core.hooksPath .githooks
+
+python scripts/gerar_indice_raiz.py
+
+if [ $? -ne 0 ]; then
+    echo "[pre-commit] Falha ao gerar INDICE.md — commit abortado."
+    exit 1
+fi
+
+git add INDICE.md
+
+python scripts/gerar_indice_tarefas.py
+
+if [ $? -ne 0 ]; then
+    echo "[pre-commit] Falha ao gerar TAREFAS.md — commit abortado."
+    exit 1
+fi
+
+git add TAREFAS.md
+
+if [ -d knowledge/confluence ]; then
+    python scripts/gerar_indice_confluence.py
+
+    if [ $? -ne 0 ]; then
+        echo "[pre-commit] Falha ao gerar knowledge/confluence/indice.md — commit abortado."
+        exit 1
+    fi
+
+    # So existe apos a primeira pagina real ser sincronizada (sem paginas,
+    # o script so avisa e nao grava o arquivo).
+    if [ -f knowledge/confluence/indice.md ]; then
+        git add knowledge/confluence/indice.md
+    fi
+
+    python scripts/gerar_indice_rotinas.py
+
+    if [ $? -ne 0 ]; then
+        echo "[pre-commit] Falha ao gerar knowledge/confluence/rotinas.md — commit abortado."
+        exit 1
+    fi
+
+    if [ -f knowledge/confluence/rotinas.md ]; then
+        git add knowledge/confluence/rotinas.md
+    fi
+fi

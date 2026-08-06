@@ -1,0 +1,305 @@
+---
+id: efd-icms-ipi-indice
+titulo: Índice do EFD ICMS/IPI
+tipo: DOCUMENTACAO
+status: APROVADO
+
+dominio:
+  - sped
+  - efd_icms_ipi
+
+fonte:
+  tipo: documento_oficial
+  nome: "Guia Prático da Escrituração Fiscal Digital - EFD ICMS/IPI"
+  versao: "3.2.3"
+  atualizacao: "06 de maio de 2026"
+
+criado_em: 2026-08-06
+atualizado_em: 2026-08-06
+---
+
+# EFD ICMS/IPI — SPED Fiscal
+
+## Registros disponíveis
+
+- [0000](04_registros/bloco_0/0000.md) — ABERTURA DO ARQUIVO DIGITAL E IDENTIFICAÇÃO DA ENTIDADE
+- [0001](04_registros/bloco_0/0001.md) — ABERTURA DO BLOCO 0
+- [0005](04_registros/bloco_0/0005.md) — DADOS COMPLEMENTARES DA ENTIDADE
+- [0015](04_registros/bloco_0/0015.md) — DADOS DO CONTRIBUINTE SUBSTITUTO OU RESPONSÁVEL PELO
+- [0100](04_registros/bloco_0/0100.md) — DADOS DO CONTABILISTA
+- [0150](04_registros/bloco_0/0150.md) — TABELA DE CADASTRO DO PARTICIPANTE
+- [0175](04_registros/bloco_0/0175.md) — ALTERAÇÃO DA TABELA DE CADASTRO DE PARTICIPANTE
+- [0190](04_registros/bloco_0/0190.md) — IDENTIFICAÇÃO DAS UNIDADES DE MEDIDA
+- [0200](04_registros/bloco_0/0200.md) — TABELA DE IDENTIFICAÇÃO DO ITEM (PRODUTO E SERVIÇOS)
+- [0205](04_registros/bloco_0/0205.md) — ALTERAÇÃO DO ITEM
+- [0206](04_registros/bloco_0/0206.md) — CÓDIGO DE PRODUTO CONFORME TABELA PUBLICADA PELA ANP
+- [0210](04_registros/bloco_0/0210.md) — CONSUMO ESPECÍFICO PADRONIZADO (VÁLIDO ATÉ 31/12/2021)
+- [0220](04_registros/bloco_0/0220.md) — FATORES DE CONVERSÃO DE UNIDADES
+- [0221](04_registros/bloco_0/0221.md) — CORRELAÇÃO ENTRE CÓDIGOS DE ITENS COMERCIALIZADOS
+- [0300](04_registros/bloco_0/0300.md) — CADASTRO DE BENS OU COMPONENTES DO ATIVO IMOBILIZADO
+- [0305](04_registros/bloco_0/0305.md) — INFORMAÇÃO SOBRE A UTILIZAÇÃO DO BEM
+- [0400](04_registros/bloco_0/0400.md) — TABELA DE NATUREZA DA OPERAÇÃO/PRESTAÇÃO
+- [0450](04_registros/bloco_0/0450.md) — TABELA DE INFORMAÇÃO COMPLEMENTAR DO DOCUMENTO
+- [0460](04_registros/bloco_0/0460.md) — TABELA DE OBSERVAÇÕES DO LANÇAMENTO FISCAL
+- [0500](04_registros/bloco_0/0500.md) — PLANO DE CONTAS CONTÁBEIS
+- [0600](04_registros/bloco_0/0600.md) — CENTRO DE CUSTOS
+- [0990](04_registros/bloco_0/0990.md) — ENCERRAMENTO DO BLOCO 0
+- [1001](04_registros/bloco_1/1001.md) — ABERTURA DO BLOCO 1
+- [1010](04_registros/bloco_1/1010.md) — OBRIGATORIEDADE DE REGISTROS DO BLOCO 1
+- [1100](04_registros/bloco_1/1100.md) — REGISTRO DE INFORMAÇÕES SOBRE EXPORTAÇÃO.
+- [1105](04_registros/bloco_1/1105.md) — DOCUMENTOS FISCAIS DE EXPORTAÇÃO.
+- [1110](04_registros/bloco_1/1110.md) — OPERAÇÕES DE EXPORTAÇÃO INDIRETA – MERCADORIAS DE
+- [1200](04_registros/bloco_1/1200.md) — CONTROLE DE CRÉDITOS FISCAIS - ICMS.
+- [1210](04_registros/bloco_1/1210.md) — UTILIZAÇÃO DE CRÉDITOS FISCAIS – ICMS.
+- [1250](04_registros/bloco_1/1250.md) — INFORMAÇÕES CONSOLIDADAS DE SALDOS DE RESTITUIÇÃO,
+- [1255](04_registros/bloco_1/1255.md) — INFORMAÇÕES CONSOLIDADAS DE SALDOS DE RESTITUIÇÃO,
+- [1300](04_registros/bloco_1/1300.md) — MOVIMENTAÇÃO DIÁRIA DE COMBUSTÍVEIS
+- [1310](04_registros/bloco_1/1310.md) — MOVIMENTAÇÃO DIÁRIA DE COMBUSTÍVEIS POR TANQUE
+- [1320](04_registros/bloco_1/1320.md) — VOLUME DE VENDAS
+- [1350](04_registros/bloco_1/1350.md) — BOMBAS
+- [1360](04_registros/bloco_1/1360.md) — LACRES DA BOMBA
+- [1370](04_registros/bloco_1/1370.md) — BICOS DA BOMBA
+- [1390](04_registros/bloco_1/1390.md) — CONTROLE DE PRODUÇÃO DE USINA
+- [1391](04_registros/bloco_1/1391.md) — PRODUÇÃO DIÁRIA DA USINA
+- [1400](04_registros/bloco_1/1400.md) — INFORMAÇÃO SOBRE VALORES AGREGADOS
+- [1500](04_registros/bloco_1/1500.md) — NOTA FISCAL/CONTA DE ENERGIA ELÉTRICA (CÓDIGO 06) –
+- [1510](04_registros/bloco_1/1510.md) — ITENS DO DOCUMENTO NOTA FISCAL/CONTA ENERGIA ELÉTRICA
+- [1600](04_registros/bloco_1/1600.md) — TOTAL DAS OPERAÇÕES COM CARTÃO DE CRÉDITO E/OU DÉBITO,
+- [1601](04_registros/bloco_1/1601.md) — OPERAÇÕES COM INSTRUMENTOS DE PAGAMENTOS ELETRÔNICOS
+- [1700](04_registros/bloco_1/1700.md) — DOCUMENTOS FISCAIS UTILIZADOS
+- [1710](04_registros/bloco_1/1710.md) — DOCUMENTOS FISCAIS CANCELADOS/INUTILIZADOS
+- [1800](04_registros/bloco_1/1800.md) — DCTA – DEMONSTRATIVO DE CRÉDITO DO ICMS SOBRE
+- [1900](04_registros/bloco_1/1900.md) — INDICADOR DE SUB-APURAÇÃO DO ICMS
+- [1910](04_registros/bloco_1/1910.md) — PERÍODO DA SUB-APURAÇÃO DO ICMS
+- [1920](04_registros/bloco_1/1920.md) — SUB-APURAÇÃO DO ICMS
+- [1921](04_registros/bloco_1/1921.md) — AJUSTE/BENEFÍCIO/INCENTIVO DA SUB-APURAÇÃO DO ICMS
+- [1922](04_registros/bloco_1/1922.md) — INFORMAÇÕES ADICIONAIS DOS AJUSTES DA SUB-APURAÇÃO DO
+- [1923](04_registros/bloco_1/1923.md) — INFORMAÇÕES ADICIONAIS DOS AJUSTES DA SUB-APURAÇÃO DO
+- [1925](04_registros/bloco_1/1925.md) — INFORMAÇÕES ADICIONAIS DA SUB-APURAÇÃO – VALORES
+- [1926](04_registros/bloco_1/1926.md) — OBRIGAÇÕES DO ICMS A RECOLHER – OPERAÇÕES REFERENTES À
+- [1960](04_registros/bloco_1/1960.md) — GIAF 1 - GUIA DE INFORMAÇÃO E APURAÇÃO DE INCENTIVOS
+- [1970](04_registros/bloco_1/1970.md) — GIAF 3 - GUIA DE INFORMAÇÃO E APURAÇÃO DE INCENTIVOS
+- [1975](04_registros/bloco_1/1975.md) — GIAF 3 - GUIA DE INFORMAÇÃO E APURAÇÃO DE INCENTIVOS
+- [1980](04_registros/bloco_1/1980.md) — GIAF 4 GUIA DE INFORMAÇÃO E APURAÇÃO DE INCENTIVOS FISCAIS
+- [1990](04_registros/bloco_1/1990.md) — ENCERRAMENTO DO BLOCO 1
+- [9001](04_registros/bloco_9/9001.md) — ABERTURA DO BLOCO 9
+- [9900](04_registros/bloco_9/9900.md) — REGISTROS DO ARQUIVO.
+- [9990](04_registros/bloco_9/9990.md) — ENCERRAMENTO DO BLOCO 9
+- [9999](04_registros/bloco_9/9999.md) — ENCERRAMENTO DO ARQUIVO DIGITAL.
+- [B001](04_registros/bloco_b/b001.md) — ABERTURA DO BLOCO B
+- [B020](04_registros/bloco_b/b020.md) — NOTA FISCAL (CÓDIGO 01), NOTA FISCAL DE SERVIÇOS (CÓDIGO 03),
+- [B025](04_registros/bloco_b/b025.md) — DETALHAMENTO POR COMBINAÇÃO DE ALÍQUOTA E ITEM DA
+- [B030](04_registros/bloco_b/b030.md) — NOTA FISCAL DE SERVIÇOS SIMPLIFICADA (CÓDIGO 3A)
+- [B035](04_registros/bloco_b/b035.md) — DETALHAMENTO POR COMBINAÇÃO DE ALÍQUOTA E ITEM DA
+- [B350](04_registros/bloco_b/b350.md) — SERVIÇOS PRESTADOS POR INSTITUIÇÕES FINANCEIRAS
+- [B420](04_registros/bloco_b/b420.md) — TOTALIZAÇÃO DOS VALORES DE SERVIÇOS PRESTADOS POR
+- [B440](04_registros/bloco_b/b440.md) — TOTALIZAÇÃO DOS VALORES RETIDOS
+- [B460](04_registros/bloco_b/b460.md) — DEDUÇÕES DO ISS
+- [B470](04_registros/bloco_b/b470.md) — APURAÇÃO DO ISS
+- [B500](04_registros/bloco_b/b500.md) — APURAÇÃO DO ISS SOCIEDADE UNIPROFISSIONAL
+- [B510](04_registros/bloco_b/b510.md) — UNIPROFISSIONAL - EMPREGADOS E SÓCIOS
+- [B990](04_registros/bloco_b/b990.md) — ENCERRAMENTO DO BLOCO B
+- [C001](04_registros/bloco_c/c001.md) — ABERTURA DO BLOCO C
+- [C100](04_registros/bloco_c/c100.md) — NOTA FISCAL (CÓDIGO 01), NOTA FISCAL AVULSA (CÓDIGO 1B),
+- [C101](04_registros/bloco_c/c101.md) — INFORMAÇÃO COMPLEMENTAR DOS DOCUMENTOS FISCAIS
+- [C105](04_registros/bloco_c/c105.md) — OPERAÇÕES COM ICMS ST RECOLHIDO PARA UF DIVERSA DO
+- [C110](04_registros/bloco_c/c110.md) — INFORMAÇÃO COMPLEMENTAR DA NOTA FISCAL (CÓDIGO 01, 1B, 04
+- [C111](04_registros/bloco_c/c111.md) — PROCESSO REFERENCIADO
+- [C112](04_registros/bloco_c/c112.md) — DOCUMENTO DE ARRECADAÇÃO REFERENCIADO
+- [C113](04_registros/bloco_c/c113.md) — DOCUMENTO FISCAL REFERENCIADO
+- [C114](04_registros/bloco_c/c114.md) — CUPOM FISCAL REFERENCIADO
+- [C115](04_registros/bloco_c/c115.md) — LOCAL DA COLETA E/OU ENTREGA (CÓDIGO 01, 1B E 04)
+- [C116](04_registros/bloco_c/c116.md) — CUPOM FISCAL ELETRÔNICO REFERENCIADO
+- [C120](04_registros/bloco_c/c120.md) — COMPLEMENTO DE DOCUMENTO - OPERAÇÕES DE IMPORTAÇÃO
+- [C130](04_registros/bloco_c/c130.md) — ISSQN, IRRF E PREVIDÊNCIA SOCIAL
+- [C140](04_registros/bloco_c/c140.md) — FATURA (CÓDIGO 01)
+- [C141](04_registros/bloco_c/c141.md) — VENCIMENTO DA FATURA (CÓDIGO 01)
+- [C160](04_registros/bloco_c/c160.md) — VOLUMES TRANSPORTADOS (CÓDIGO 01 E 04) - EXCETO
+- [C165](04_registros/bloco_c/c165.md) — OPERAÇÕES COM COMBUSTÍVEIS (CÓDIGO 01).
+- [C170](04_registros/bloco_c/c170.md) — ITENS DO DOCUMENTO (CÓDIGO 01, 1B, 04 e 55).
+- [C171](04_registros/bloco_c/c171.md) — ARMAZENAMENTO DE COMBUSTÍVEIS (código 01, 55).
+- [C172](04_registros/bloco_c/c172.md) — OPERAÇÕES COM ISSQN (CÓDIGO 01)
+- [C173](04_registros/bloco_c/c173.md) — OPERAÇÕES COM MEDICAMENTOS (CÓDIGO 01 e 55)
+- [C174](04_registros/bloco_c/c174.md) — OPERAÇÕES COM ARMAS DE FOGO (CÓDIGO 01)
+- [C175](04_registros/bloco_c/c175.md) — OPERAÇÕES COM VEÍCULOS NOVOS (CÓDIGO 01 e 55)
+- [C176](04_registros/bloco_c/c176.md) — RESSARCIMENTO DE ICMS E FUNDO DE COMBATE À POBREZA (FCP)
+- [C177](04_registros/bloco_c/c177.md) — OPERAÇÕES COM PRODUTOS SUJEITOS A SELO DE CONTROLE IPI
+- [C178](04_registros/bloco_c/c178.md) — OPERAÇÕES COM PRODUTOS SUJEITOS À TRIBUTAÇÃO DE IPI POR
+- [C179](04_registros/bloco_c/c179.md) — INFORMAÇÕES COMPLEMENTARES ST (CÓDIGO 01)
+- [C180](04_registros/bloco_c/c180.md) — INFORMAÇÕES COMPLEMENTARES DAS OPERAÇÕES DE ENTRADA
+- [C185](04_registros/bloco_c/c185.md) — INFORMAÇÕES COMPLEMENTARES DAS OPERAÇÕES DE SAÍDA DE
+- [C190](04_registros/bloco_c/c190.md) — REGISTRO ANALÍTICO DO DOCUMENTO (CÓDIGO 01, 1B, 04, 55 e 65)
+- [C191](04_registros/bloco_c/c191.md) — INFORMAÇÕES DO FUNDO DE COMBATE À POBREZA – FCP – NA NF-
+- [C195](04_registros/bloco_c/c195.md) — OBSERVAÇÕES DO LANÇAMENTO FISCAL (CÓDIGO 01, 1B, 04, 55 E 65)
+- [C197](04_registros/bloco_c/c197.md) — OUTRAS OBRIGAÇÕES TRIBUTÁRIAS, AJUSTES E INFORMAÇÕES DE
+- [C300](04_registros/bloco_c/c300.md) — RESUMO DIÁRIO DAS NOTAS FISCAIS DE VENDA A CONSUMIDOR
+- [C310](04_registros/bloco_c/c310.md) — DOCUMENTOS CANCELADOS DE NOTAS FISCAIS DE VENDA A
+- [C320](04_registros/bloco_c/c320.md) — REGISTRO ANALÍTICO DO RESUMO DIÁRIO DAS NOTAS FISCAIS DE
+- [C321](04_registros/bloco_c/c321.md) — ITENS DO RESUMO DIÁRIO DOS DOCUMENTOS (CÓDIGO 02).
+- [C330](04_registros/bloco_c/c330.md) — INFORMAÇÕES COMPLEMENTARES DAS OPERAÇÕES DE SAÍDA DE
+- [C350](04_registros/bloco_c/c350.md) — NOTA FISCAL DE VENDA A CONSUMIDOR (CÓDIGO 02)
+- [C370](04_registros/bloco_c/c370.md) — ITENS DO DOCUMENTO (CÓDIGO 02)
+- [C380](04_registros/bloco_c/c380.md) — INFORMAÇÕES COMPLEMENTARES DAS OPERAÇÕES DE SAÍDA DE
+- [C390](04_registros/bloco_c/c390.md) — REGISTRO ANALÍTICO DAS NOTAS FISCAIS DE VENDA A
+- [C400](04_registros/bloco_c/c400.md) — EQUIPAMENTO ECF (CÓDIGO 02, 2D e 60)
+- [C405](04_registros/bloco_c/c405.md) — REDUÇÃO Z (CÓDIGO 02, 2D e 60)
+- [C410](04_registros/bloco_c/c410.md) — PIS E COFINS TOTALIZADOS NO DIA (CÓDIGO 02 e 2D)
+- [C420](04_registros/bloco_c/c420.md) — REGISTRO DOS TOTALIZADORES PARCIAIS DA REDUÇÃO Z (COD 02,
+- [C425](04_registros/bloco_c/c425.md) — RESUMO DE ITENS DO MOVIMENTO DIÁRIO (CÓDIGO 02 e 2D)
+- [C430](04_registros/bloco_c/c430.md) — INFORMAÇÕES COMPLEMENTARES DAS OPERAÇÕES DE SAÍDA DE
+- [C460](04_registros/bloco_c/c460.md) — DOCUMENTO FISCAL EMITIDO POR ECF (CÓDIGO 02, 2D e 60)
+- [C465](04_registros/bloco_c/c465.md) — COMPLEMENTO DO CUPOM FISCAL ELETRÔNICO EMITIDO POR
+- [C470](04_registros/bloco_c/c470.md) — ITENS DO DOCUMENTO FISCAL EMITIDO POR ECF (CÓDIGO 02 e 2D)
+- [C480](04_registros/bloco_c/c480.md) — INFORMAÇÕES COMPLEMENTARES DAS OPERAÇÕES DE SAÍDA DE
+- [C490](04_registros/bloco_c/c490.md) — REGISTRO ANALÍTICO DO MOVIMENTO DIÁRIO (CÓDIGO 02, 2D e 60)
+- [C495](04_registros/bloco_c/c495.md) — RESUMO MENSAL DE ITENS DO ECF POR ESTABELECIMENTO
+- [C500](04_registros/bloco_c/c500.md) — NOTA FISCAL/CONTA DE ENERGIA ELÉTRICA (CÓDIGO 06), NOTA
+- [C510](04_registros/bloco_c/c510.md) — ITENS DO DOCUMENTO NOTA FISCAL/CONTA ENERGIA ELÉTRICA
+- [C590](04_registros/bloco_c/c590.md) — REGISTRO ANALÍTICO DO DOCUMENTO – NOTA FISCAL/CONTA DE
+- [C591](04_registros/bloco_c/c591.md) — INFORMAÇÕES DO FUNDO DE COMBATE À POBREZA – FCP NA NF3e
+- [C595](04_registros/bloco_c/c595.md) — OBSERVAÇÕES DO LANÇAMENTO FISCAL (CÓDIGOS 06, 28, 29 e 66)
+- [C597](04_registros/bloco_c/c597.md) — OUTRAS OBRIGAÇÕES TRIBUTÁRIAS, AJUSTES E INFORMAÇÕES DE
+- [C600](04_registros/bloco_c/c600.md) — CONSOLIDAÇÃO DIÁRIA DE NOTAS FISCAIS/CONTAS DE ENERGIA
+- [C601](04_registros/bloco_c/c601.md) — DOCUMENTOS CANCELADOS – CONSOLIDAÇÃO DIÁRIA DE NOTAS
+- [C610](04_registros/bloco_c/c610.md) — ITENS DO DOCUMENTO CONSOLIDADO (CÓDIGO 06), NOTA
+- [C690](04_registros/bloco_c/c690.md) — REGISTRO ANALÍTICO DOS DOCUMENTOS (NOTAS FISCAIS/CONTAS
+- [C700](04_registros/bloco_c/c700.md) — CONSOLIDAÇÃO DOS DOCUMENTOS NF/CONTA ENERGIA ELÉTRICA
+- [C790](04_registros/bloco_c/c790.md) — REGISTRO ANALÍTICO DOS DOCUMENTOS (CÓDIGOS 06, 28 e 66).
+- [C791](04_registros/bloco_c/c791.md) — REGISTRO DE INFORMAÇÕES DE ST POR UF (CÓDIGOS 06 e 66)
+- [C800](04_registros/bloco_c/c800.md) — CUPOM FISCAL ELETRÔNICO – SAT (CF-E-SAT) (CÓDIGO 59)
+- [C810](04_registros/bloco_c/c810.md) — ITENS DO DOCUMENTO DO CUPOM FISCAL ELETRÔNICO – SAT (CF-
+- [C815](04_registros/bloco_c/c815.md) — INFORMAÇÕES COMPLEMENTARES DAS OPERAÇÕES DE SAÍDA DE
+- [C850](04_registros/bloco_c/c850.md) — REGISTRO ANALÍTICO DO CF-E-SAT (CODIGO 59)
+- [C855](04_registros/bloco_c/c855.md) — OBSERVAÇÕES DO LANÇAMENTO FISCAL (CÓDIGO 59)
+- [C857](04_registros/bloco_c/c857.md) — OUTRAS OBRIGAÇÕES TRIBUTÁRIAS, AJUSTES E INFORMAÇÕES DE
+- [C860](04_registros/bloco_c/c860.md) — IDENTIFICAÇÃO DO EQUIPAMENTO SAT-CF-E
+- [C870](04_registros/bloco_c/c870.md) — ITENS DO RESUMO DIÁRIO DOS DOCUMENTOS (CF-E-SAT) (CÓDIGO
+- [C880](04_registros/bloco_c/c880.md) — INFORMAÇÕES COMPLEMENTARES DAS OPERAÇÕES DE SAÍDA DE
+- [C890](04_registros/bloco_c/c890.md) — RESUMO DIÁRIO DO CF-E-SAT (CÓDIGO 59) POR EQUIPAMENTO SAT-
+- [C895](04_registros/bloco_c/c895.md) — OBSERVAÇÕES DO LANÇAMENTO FISCAL (CÓDIGO 59)
+- [C897](04_registros/bloco_c/c897.md) — OUTRAS OBRIGAÇÕES TRIBUTÁRIAS, AJUSTES E INFORMAÇÕES DE
+- [C990](04_registros/bloco_c/c990.md) — ENCERRAMENTO DO BLOCO C
+- [D001](04_registros/bloco_d/d001.md) — ABERTURA DO BLOCO D
+- [D100](04_registros/bloco_d/d100.md) — NOTA FISCAL DE SERVIÇO DE TRANSPORTE (CÓDIGO 07) E
+- [D101](04_registros/bloco_d/d101.md) — INFORMAÇÃO COMPLEMENTAR DOS DOCUMENTOS FISCAIS
+- [D110](04_registros/bloco_d/d110.md) — ITENS DO DOCUMENTO – NOTA FISCAL DE SERVIÇOS DE
+- [D120](04_registros/bloco_d/d120.md) — COMPLEMENTO DA NOTA FISCAL DE SERVIÇOS DE TRANSPORTE
+- [D130](04_registros/bloco_d/d130.md) — COMPLEMENTO DO CONHECIMENTO RODOVIÁRIO DE CARGAS
+- [D140](04_registros/bloco_d/d140.md) — COMPLEMENTO DO CONHECIMENTO AQUAVIÁRIO DE CARGAS
+- [D150](04_registros/bloco_d/d150.md) — COMPLEMENTO DO CONHECIMENTO AÉREO (CÓDIGO 10)
+- [D160](04_registros/bloco_d/d160.md) — CARGA TRANSPORTADA (CÓDIGO 08, 8B, 09, 10, 11, 26 e 27)
+- [D161](04_registros/bloco_d/d161.md) — LOCAL DA COLETA E ENTREGA (CÓDIGO 08, 8B, 09, 10, 11 e 26)
+- [D162](04_registros/bloco_d/d162.md) — IDENTIFICAÇÃO DOS DOCUMENTOS FISCAIS (CÓDIGOS 08, 8B, 09, 10,
+- [D170](04_registros/bloco_d/d170.md) — COMPLEMENTO DO CONHECIMENTO MULTIMODAL DE CARGAS
+- [D180](04_registros/bloco_d/d180.md) — MODAIS (CÓDIGO 26)
+- [D190](04_registros/bloco_d/d190.md) — REGISTRO ANALÍTICO DOS DOCUMENTOS (CÓDIGO 07, 08, 8B, 09, 10,
+- [D195](04_registros/bloco_d/d195.md) — OBSERVAÇÕES DO LANÇAMENTO FISCAL (CÓDIGO 07, 08, 8B, 09, 10,
+- [D197](04_registros/bloco_d/d197.md) — OUTRAS OBRIGAÇÕES TRIBUTÁRIAS, AJUSTES E INFORMAÇÕES DE
+- [D300](04_registros/bloco_d/d300.md) — REGISTRO ANALÍTICO DOS BILHETES CONSOLIDADOS DE
+- [D301](04_registros/bloco_d/d301.md) — DOCUMENTOS CANCELADOS DOS BILHETES DE PASSAGEM
+- [D310](04_registros/bloco_d/d310.md) — COMPLEMENTO DOS BILHETES (CÓDIGO 13, 14, 15 E 16).
+- [D350](04_registros/bloco_d/d350.md) — EQUIPAMENTO ECF (CÓDIGOS 2E, 13, 14, 15 e 16).
+- [D355](04_registros/bloco_d/d355.md) — REDUÇÃO Z (CÓDIGOS 2E, 13, 14, 15 e 16).
+- [D360](04_registros/bloco_d/d360.md) — PIS E COFINS TOTALIZADOS NO DIA (CÓDIGOS 2E, 13, 14, 15 e 16).
+- [D365](04_registros/bloco_d/d365.md) — REGISTRO DOS TOTALIZADORES PARCIAIS DA REDUÇÃO Z
+- [D370](04_registros/bloco_d/d370.md) — COMPLEMENTO DOS DOCUMENTOS INFORMADOS (CÓDIGOS 13, 14,
+- [D390](04_registros/bloco_d/d390.md) — REGISTRO ANALÍTICO DO MOVIMENTO DIÁRIO (CÓDIGOS 13, 14, 15,
+- [D400](04_registros/bloco_d/d400.md) — RESUMO DE MOVIMENTO DIÁRIO - RMD (CÓDIGO 18).
+- [D410](04_registros/bloco_d/d410.md) — DOCUMENTOS INFORMADOS (CÓDIGOS 13, 14, 15 E 16).
+- [D411](04_registros/bloco_d/d411.md) — DOCUMENTOS CANCELADOS DOS DOCUMENTOS INFORMADOS
+- [D420](04_registros/bloco_d/d420.md) — COMPLEMENTO DOS DOCUMENTOS INFORMADOS (CÓDIGO 13, 14,
+- [D500](04_registros/bloco_d/d500.md) — NOTA FISCAL DE SERVIÇO DE COMUNICAÇÃO (CÓDIGO 21) E NOTA
+- [D510](04_registros/bloco_d/d510.md) — ITENS DO DOCUMENTO – NOTA FISCAL DE SERVIÇO DE
+- [D530](04_registros/bloco_d/d530.md) — TERMINAL FATURADO.
+- [D590](04_registros/bloco_d/d590.md) — REGISTRO ANALÍTICO DO DOCUMENTO (CÓDIGO 21 E 22).
+- [D600](04_registros/bloco_d/d600.md) — CONSOLIDAÇÃO DA PRESTAÇÃO DE SERVIÇOS - NOTAS DE SERVIÇO
+- [D610](04_registros/bloco_d/d610.md) — ITENS DO DOCUMENTO CONSOLIDADO (CÓDIGO 21 E 22).
+- [D690](04_registros/bloco_d/d690.md) — REGISTRO ANALÍTICO DOS DOCUMENTOS (CÓDIGOS 21 e 22).
+- [D695](04_registros/bloco_d/d695.md) — CONSOLIDAÇÃO DA PRESTAÇÃO DE SERVIÇOS – NOTAS DE SERVIÇO
+- [D696](04_registros/bloco_d/d696.md) — REGISTRO ANALÍTICO DOS DOCUMENTOS (CÓDIGO 21 E 22).
+- [D697](04_registros/bloco_d/d697.md) — REGISTRO DE INFORMAÇÕES DE OUTRAS UFs, RELATIVAMENTE
+- [D730](04_registros/bloco_d/d730.md) — REGISTRO ANALÍTICO NOTA FISCAL FATURA ELETRÔNICA DE
+- [D731](04_registros/bloco_d/d731.md) — INFORMAÇÕES DO FUNDO DE COMBATE À POBREZA – FCP –
+- [D735](04_registros/bloco_d/d735.md) — OBSERVAÇÕES DO LANÇAMENTO FISCAL (CÓDIGO 62)
+- [D737](04_registros/bloco_d/d737.md) — OUTRAS OBRIGAÇÕES TRIBUTÁRIAS, AJUSTES E INFORMAÇÕES DE
+- [D750](04_registros/bloco_d/d750.md) — ESCRITURAÇÃO CONSOLIDADA DA NOTA FISCAL FATURA
+- [D760](04_registros/bloco_d/d760.md) — REGISTRO ANALÍTICO DA ESCRITURAÇÃO CONSOLIDADA DA NOTA
+- [D761](04_registros/bloco_d/d761.md) — INFORMAÇÕES DO FUNDO DE COMBATE À POBREZA – FCP –
+- [D990](04_registros/bloco_d/d990.md) — ENCERRAMENTO DO BLOCO D.
+- [E001](04_registros/bloco_e/e001.md) — ABERTURA DO BLOCO E
+- [E100](04_registros/bloco_e/e100.md) — PERÍODO DA APURAÇÃO DO ICMS
+- [E110](04_registros/bloco_e/e110.md) — APURAÇÃO DO ICMS – OPERAÇÕES PRÓPRIAS
+- [E111](04_registros/bloco_e/e111.md) — AJUSTE/BENEFÍCIO/INCENTIVO DA APURAÇÃO DO ICMS
+- [E112](04_registros/bloco_e/e112.md) — INFORMAÇÕES ADICIONAIS DOS AJUSTES DA APURAÇÃO DO ICMS
+- [E113](04_registros/bloco_e/e113.md) — INFORMAÇÕES ADICIONAIS DOS AJUSTES DA APURAÇÃO DO ICMS –
+- [E116](04_registros/bloco_e/e116.md) — OBRIGAÇÕES DO ICMS RECOLHIDO OU A RECOLHER – OPERAÇÕES
+- [E200](04_registros/bloco_e/e200.md) — PERÍODO DA APURAÇÃO DO ICMS - SUBSTITUIÇÃO TRIBUTÁRIA
+- [E210](04_registros/bloco_e/e210.md) — APURAÇÃO DO ICMS – SUBSTITUIÇÃO TRIBUTÁRIA
+- [E230](04_registros/bloco_e/e230.md) — INFORMAÇÕES ADICIONAIS DOS AJUSTES DA APURAÇÃO DO ICMS
+- [E240](04_registros/bloco_e/e240.md) — INFORMAÇÕES ADICIONAIS DOS AJUSTES DA APURAÇÃO DO ICMS
+- [E250](04_registros/bloco_e/e250.md) — OBRIGAÇÕES DO ICMS RECOLHIDO OU A RECOLHER –
+- [E300](04_registros/bloco_e/e300.md) — PERÍODO DE APURAÇÃO DO FUNDO DE COMBATE À POBREZA E DO
+- [E310](04_registros/bloco_e/e310.md) — APURAÇÃO DO ICMS DIFERENCIAL DE ALÍQUOTA – UF
+- [E311](04_registros/bloco_e/e311.md) — AJUSTE/BENEFÍCIO/INCENTIVO DA APURAÇÃO DO FUNDO DE
+- [E312](04_registros/bloco_e/e312.md) — INFORMAÇÕES ADICIONAIS DOS AJUSTES DA APURAÇÃO DO FUNDO
+- [E313](04_registros/bloco_e/e313.md) — INFORMAÇÕES ADICIONAIS DOS AJUSTES DA APURAÇÃO DO FUNDO
+- [E316](04_registros/bloco_e/e316.md) — OBRIGAÇÕES RECOLHIDAS OU A RECOLHER – FUNDO DE COMBATE
+- [E500](04_registros/bloco_e/e500.md) — PERÍODO DE APURAÇÃO DO IPI
+- [E510](04_registros/bloco_e/e510.md) — CONSOLIDAÇÃO DOS VALORES DO IPI
+- [E520](04_registros/bloco_e/e520.md) — APURAÇÃO DO IPI
+- [E530](04_registros/bloco_e/e530.md) — AJUSTES DA APURAÇÃO DO IPI
+- [E531](04_registros/bloco_e/e531.md) — INFORMAÇÕES ADICIONAIS DOS AJUSTES DA APURAÇÃO DO IPI –
+- [E990](04_registros/bloco_e/e990.md) — ENCERRAMENTO DO BLOCO E
+- [G001](04_registros/bloco_e/g001.md) — ABERTURA DO BLOCO G
+- [G110](04_registros/bloco_e/g110.md) — ICMS – ATIVO PERMANENTE – CIAP
+- [G125](04_registros/bloco_e/g125.md) — MOVIMENTAÇÃO DE BEM OU COMPONENTE DO ATIVO
+- [G126](04_registros/bloco_e/g126.md) — OUTROS CRÉDITOS CIAP
+- [G130](04_registros/bloco_e/g130.md) — IDENTIFICAÇÃO DO DOCUMENTO FISCAL
+- [G140](04_registros/bloco_e/g140.md) — IDENTIFICAÇÃO DO ITEM DO DOCUMENTO FISCAL
+- [G990](04_registros/bloco_e/g990.md) — ENCERRAMENTO DO BLOCO G
+- [H001](04_registros/bloco_h/h001.md) — ABERTURA DO BLOCO H
+- [H005](04_registros/bloco_h/h005.md) — TOTAIS DO INVENTÁRIO
+- [H010](04_registros/bloco_h/h010.md) — INVENTÁRIO.
+- [H020](04_registros/bloco_h/h020.md) — INFORMAÇÃO COMPLEMENTAR DO INVENTÁRIO
+- [H990](04_registros/bloco_h/h990.md) — ENCERRAMENTO DO BLOCO H.
+- [K001](04_registros/bloco_k/k001.md) — ABERTURA DO BLOCO K
+- [K010](04_registros/bloco_k/k010.md) — INFORMAÇÃO SOBRE O TIPO DE LEIAUTE (SIMPLIFICADO /
+- [K100](04_registros/bloco_k/k100.md) — PERÍODO DE APURAÇÃO DO ICMS/IPI
+- [K200](04_registros/bloco_k/k200.md) — ESTOQUE ESCRITURADO
+- [K210](04_registros/bloco_k/k210.md) — DESMONTAGEM DE MERCADORIAS – ITEM DE ORIGEM
+- [K215](04_registros/bloco_k/k215.md) — DESMONTAGEM DE MERCADORIAS – ITENS DE DESTINO
+- [K220](04_registros/bloco_k/k220.md) — OUTRAS MOVIMENTAÇÕES INTERNAS ENTRE MERCADORIAS
+- [K230](04_registros/bloco_k/k230.md) — ITENS PRODUZIDOS
+- [K235](04_registros/bloco_k/k235.md) — INSUMOS CONSUMIDOS
+- [K250](04_registros/bloco_k/k250.md) — INDUSTRIALIZAÇÃO EFETUADA POR TERCEIROS – ITENS
+- [K255](04_registros/bloco_k/k255.md) — INDUSTRIALIZAÇÃO EM TERCEIROS – INSUMOS CONSUMIDOS
+- [K260](04_registros/bloco_k/k260.md) — REPROCESSAMENTO/REPARO DE PRODUTO/INSUMO
+- [K265](04_registros/bloco_k/k265.md) — REPROCESSAMENTO/REPARO – MERCADORIAS CONSUMIDAS E/OU
+- [K270](04_registros/bloco_k/k270.md) — CORREÇÃO DE APONTAMENTO DOS REGISTROS K210, K220, K230,
+- [K275](04_registros/bloco_k/k275.md) — CORREÇÃO DE APONTAMENTO E RETORNO DE INSUMOS DOS
+- [K280](04_registros/bloco_k/k280.md) — CORREÇÃO DE APONTAMENTO – ESTOQUE ESCRITURADO
+- [K290](04_registros/bloco_k/k290.md) — PRODUÇÃO CONJUNTA – ORDEM DE PRODUÇÃO
+- [K291](04_registros/bloco_k/k291.md) — PRODUÇÃO CONJUNTA – ITENS PRODUZIDOS
+- [K292](04_registros/bloco_k/k292.md) — PRODUÇÃO CONJUNTA – INSUMOS CONSUMIDOS
+- [K300](04_registros/bloco_k/k300.md) — PRODUÇÃO CONJUNTA – INDUSTRIALIZAÇÃO EFETUADA POR
+- [K301](04_registros/bloco_k/k301.md) — PRODUÇÃO CONJUNTA – INDUSTRIALIZAÇÃO EFETUADA POR
+- [K302](04_registros/bloco_k/k302.md) — PRODUÇÃO CONJUNTA – INDUSTRIALIZAÇÃO EFETUADA POR
+- [K990](04_registros/bloco_k/k990.md) — ENCERRAMENTO DO BLOCO K
+
+## Blocos
+
+- Bloco 0 — Abertura, Identificação e Referências
+- Bloco B — Escrituração do ISS (Livro de Apuração do ISS)
+- Bloco C — Documentos Fiscais I — Mercadorias (ICMS/IPI)
+- Bloco D — Documentos Fiscais II — Serviços (ICMS)
+- Bloco E — Apuração do ICMS e do IPI
+- Bloco G — Controle do Crédito de ICMS do Ativo Permanente (CIAP)
+- Bloco H — Inventário Físico
+- Bloco K — Controle da Produção e do Estoque
+- Bloco 1 — Outras Informações
+- Bloco 9 — Controle e Encerramento do Arquivo Digital
+
+## Fonte
+
+Guia Prático da Escrituração Fiscal Digital - EFD ICMS/IPI.
+Atualização: 06 de maio de 2026.

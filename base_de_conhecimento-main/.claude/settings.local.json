@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"import fitz; print\\('PyMuPDF ok:', fitz.__doc__[:50] if fitz.__doc__ else 'ok'\\)\")",
+      "Bash(python3 -c \"import fitz\")",
+      "Bash(python scripts/extrair_ecd.py)",
+      "Bash(python3 -c ' *)",
+      "Bash(python3)",
+      "Bash(git push *)",
+      "Bash(python scripts/gerar_indice_raiz.py)",
+      "Bash(git add *)",
+      "Bash(git commit -m ' *)",
+      "mcp__visualize__read_me",
+      "mcp__visualize__show_widget",
+      "Bash(python -c \"import pymysql\")",
+      "Bash(python -c \"import mysql.connector\")"
+    ]
+  }
+}

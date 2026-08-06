@@ -1,0 +1,8 @@
+python-dotenv
+requests
+PyYAML
+PyMySQL
+PyMuPDF
+tree-sitter
+tree-sitter-java
+tree-sitter-typescript

@@ -1,0 +1,32 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"import fitz; print\\('PyMuPDF ok:', fitz.__doc__[:50] if fitz.__doc__ else 'ok'\\)\")",
+      "Bash(python3 -c \"import fitz\")",
+      "Bash(python scripts/extrair_ecd.py)",
+      "Bash(python3 -c ' *)",
+      "Bash(python3)",
+      "Bash(git push *)",
+      "Bash(python scripts/gerar_indice_raiz.py)",
+      "Bash(git add *)",
+      "Bash(git commit -m ' *)",
+      "mcp__visualize__read_me",
+      "mcp__visualize__show_widget",
+      "Bash(python -c \"import pymysql\")",
+      "Bash(python -c \"import mysql.connector\")",
+      "mcp__049cac2e-4900-4d2b-821b-33db68502ebd__getJiraIssue",
+      "Bash(python scripts/criar_pasta_tarefa.py NMTZ-11218)",
+      "Bash(python scripts/gerar_indice_tarefas.py)",
+      "Bash(python -c ' *)",
+      "Bash(cp \"C:/Users/jakeline.verdi/Downloads/file \\(1\\).pdf\" \"D:/CLAUDE/FILT/fonte/efd_icms_ipi/manual_efd_icms_ipi.pdf\")",
+      "Bash(cp \"C:/Users/jakeline.verdi/Downloads/efd_ontribuicoes.pdf\" \"D:/CLAUDE/FILT/fonte/efd_contribuicoes/manual_efd_contribuicoes.pdf\")",
+      "Bash(cp \"C:/Users/jakeline.verdi/Downloads/LeiauteGIAM10.0.pdf\" \"D:/CLAUDE/FILT/fonte/gia_to/leiaute_giam_10.0.pdf\")",
+      "Bash(python \"D:/CLAUDE/FILT/scripts/extrair_efd_icms_ipi.py\" --help)",
+      "Bash(python scripts/extrair_efd_icms_ipi.py)",
+      "Bash(rm -rf knowledge/dominio/sped/efd_icms_ipi/04_registros)",
+      "Bash(python scripts/extrair_efd_icms_ipi.py --todos)",
+      "Bash(python scripts/extrair_efd_contribuicoes.py)",
+      "Bash(python scripts/_gerar_gia_to.py)"
+    ]
+  }
+}
