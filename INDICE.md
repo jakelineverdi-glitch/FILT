@@ -21,6 +21,7 @@
 - [ECD](dominio/sped/ecd/indice.md)
 - [EFD_CONTRIBUICOES](dominio/sped/efd_contribuicoes/indice.md)
 - [EFD_ICMS_IPI](dominio/sped/efd_icms_ipi/indice.md)
+- [EFD_REINF](dominio/sped/efd_reinf/indice.md)
 
 ## Investigação disponível
 

@@ -80,3 +80,19 @@ PADROES_CABECALHO_RODAPE_GUIA_PRATICO = [
     re.compile(r"^Guia Prático", re.IGNORECASE),
     re.compile(r"^Atualização:?\s*\d", re.IGNORECASE),
 ]
+
+# Terceira família de publicação da RFB: os "Leiautes dos eventos" da
+# EFD-Reinf (e os respectivos Anexos I/II) repetem só o próprio título como
+# cabeçalho, sem o "Atualização:"/"RFB/Subsecretaria" da família ECD.
+PADROES_CABECALHO_RODAPE_EFD_REINF = [
+    re.compile(r"^Leiautes dos eventos da EFD-Reinf", re.IGNORECASE),
+    re.compile(r"^Anexo (I|II) dos leiautes da EFD-Reinf", re.IGNORECASE),
+]
+
+# "R-1000 - Informações do contribuinte" (evento da EFD-Reinf). Diferente da
+# família Bloco/Registro: a EFD-Reinf organiza o leiaute em "eventos"
+# identificados por código R-NNNN, sem agrupamento em blocos.
+PADRAO_EVENTO_REINF = re.compile(
+    r"(R-\d{4})\s*-\s*(.+)",
+    re.IGNORECASE
+)
