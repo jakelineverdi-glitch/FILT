@@ -279,3 +279,46 @@ Segundo achado, mais estrutural: nos dois Guias Práticos, o marcador usado pela
 Achado no próprio PDF oficial da GIA-TO (não é bug da extração, é inconsistência da publicação): nas tabelas de campo dos Segmentos R e S, a coluna "Observações" do primeiro campo (R1, S1) traz `=K` e `=P` respectivamente — valores que fazem sentido para os Segmentos K e P, mas não para R e S. Registrado como observação no Markdown de cada um; sinalizar ao usuário se isso gerar dúvida ao validar preenchimento real (o campo Segmento deve conter o próprio código do segmento).
 
 `scripts/gerar_indice_raiz.py` rodado após a geração — `INDICE.md` já lista os três domínios novos (`dominio/fiscal/gia_to`, `dominio/sped/efd_contribuicoes`, `dominio/sped/efd_icms_ipi`).
+
+---
+
+## 16. NOVA FONTE ADICIONADA À BIBLIOTECA: EFD-Reinf (sessão 2026-08-06)
+
+Resolve a pendência registrada na seção 5 ("`fonte/efd-reinf/` — 5 arquivos, ainda sem extração/indexação"). O
+usuário trouxe também 2 arquivos novos que não estavam na pendência original: `NOTA TÉCNICA EFD_REINF
+02_2026.pdf` e uma versão atualizada de `Evento R-4010.xlsx`.
+
+**Leiaute dos eventos** (`fonte/efd-reinf/Leiautes da EFD-Reinf versão 2.1.2b.pdf`, 75 páginas, Versão
+2.1.2b, outubro de 2025, Anexo ao ADE Cofis nº 23/2023) — `scripts/extrair_efd_reinf.py` (novo). 23 eventos
+gerados em `knowledge/dominio/sped/efd_reinf/02_eventos/` (R-1000 a R-9015).
+
+Diferença estrutural em relação à família ECD/EFD ICMS-IPI/EFD Contribuições: a EFD-Reinf organiza o
+leiaute em **eventos** (`R-NNNN - <título>`), sem agrupamento em blocos — usa `padrao_grupo=None`. Isso expôs
+uma limitação do motor genérico: `gerar_indice`/`executar` sempre criavam uma subpasta
+`<rotulo_grupo>_desconhecido/` mesmo sem conceito de grupo. Corrigido em `core/gerenciadores/extrator_pdf/engine.py`
+— pastas de unidade só ganham a subpasta de grupo quando `config.padrao_grupo is not None` (não afeta os
+extratores já existentes, todos com grupo definido). Novo padrão `PADRAO_EVENTO_REINF` e novo preset de
+cabeçalho/rodapé `PADROES_CABECALHO_RODAPE_EFD_REINF` em `valores_padrao_sped.py` (o cabeçalho aqui é só o
+título do documento repetido, sem "Atualização:"/"RFB/Subsecretaria").
+
+**Regras de validação nomeadas** (`Anexo II - Regras.pdf`, 4 páginas, ~37 regras `REGRA_XXX`) — pequeno o
+suficiente para transcrever à mão em [regras_validacao.md](knowledge/dominio/sped/efd_reinf/regras_validacao.md),
+já que cada evento no leiaute só referencia o *nome* da regra (ex: "REGRA_EMAIL_VALIDO"), sem repetir a
+descrição.
+
+**Controle de alterações** (2.1.2a → 2.1.2b, 1 página) e a **Nota Técnica 02/2026** (ajuste no R-4010 e na
+Tabela 01 de Natureza de Rendimentos, ainda não incorporado a uma versão numerada do leiaute) também
+transcritos à mão, em [controle_alteracoes.md](knowledge/dominio/sped/efd_reinf/controle_alteracoes.md) e
+[notas_tecnicas/nota_tecnica_02_2026.md](knowledge/dominio/sped/efd_reinf/notas_tecnicas/nota_tecnica_02_2026.md).
+
+**Não transcritos integralmente** (baixo retorno vs. esforço): o Anexo I - Tabelas (71 páginas, tabelas de
+código como Natureza de Rendimentos, Países, Classificação Tributária, CPRB) e o Manual de orientação do
+usuário (186 páginas, guia de processo/negócio, versão 2.1.2.1 — levemente anterior à 2.1.2b do leiaute).
+Ambos ficam só em `fonte/efd-reinf/`, com um resumo do que cada um contém (sumário + página) em
+[referencias_complementares.md](knowledge/dominio/sped/efd_reinf/referencias_complementares.md), para
+saber quando vale abrir o PDF fonte direto. `Evento R-4010.xlsx` (planilha de exemplo) também só referenciado,
+não convertido.
+
+`indice.md` da EFD-Reinf tem uma seção "Outros documentos" adicionada manualmente (não gerada pelo script) —
+comentário deixado no próprio arquivo para reaplicar essa seção se o leiaute mudar de versão e o script for
+rodado de novo. `scripts/gerar_indice_raiz.py` rodado após a geração — `INDICE.md` já lista `dominio/sped/efd_reinf`.

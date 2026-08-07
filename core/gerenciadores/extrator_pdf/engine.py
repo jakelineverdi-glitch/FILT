@@ -531,13 +531,15 @@ def gerar_indice(config: ConfiguracaoExtracao, unidades: dict) -> str:
 
         unidade = unidades[codigo]
 
-        grupo = unidade["grupo"] or "desconhecido"
-
-        caminho = (
-            f"{config.pasta_unidades}/"
-            f"{config.rotulo_grupo.lower()}_{grupo.lower()}/"
-            f"{codigo.lower()}.md"
-        )
+        if config.padrao_grupo is not None:
+            grupo = unidade["grupo"] or "desconhecido"
+            caminho = (
+                f"{config.pasta_unidades}/"
+                f"{config.rotulo_grupo.lower()}_{grupo.lower()}/"
+                f"{codigo.lower()}.md"
+            )
+        else:
+            caminho = f"{config.pasta_unidades}/{codigo.lower()}.md"
 
         linhas.append(
             f"- [{codigo}]({caminho}) — "
@@ -623,9 +625,11 @@ def executar(config: ConfiguracaoExtracao, pdf_path: Path, todos: bool = False) 
 
     for codigo, unidade in unidades.items():
 
-        grupo = unidade["grupo"] or "desconhecido"
-
-        pasta = config.knowledge_dir / config.pasta_unidades / f"{config.rotulo_grupo.lower()}_{grupo.lower()}"
+        if config.padrao_grupo is not None:
+            grupo = unidade["grupo"] or "desconhecido"
+            pasta = config.knowledge_dir / config.pasta_unidades / f"{config.rotulo_grupo.lower()}_{grupo.lower()}"
+        else:
+            pasta = config.knowledge_dir / config.pasta_unidades
 
         garantir_pasta(pasta)
 
